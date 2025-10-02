@@ -68,7 +68,16 @@ namespace ciklus_feladatsor3
                 Console.WriteLine("Nincs 5-nél kisebb szám a listában.");
             }
             Console.WriteLine("----------------------------------------");
-
+            int db = 0;
+            Console.Write("A 90-nél nagyobb számok: ");
+            foreach (var item in szamok)
+            {
+                if (item > 90)
+                {
+                    db++;
+                    Console.Write(item + " ");
+                }
+            }
 
 
 
