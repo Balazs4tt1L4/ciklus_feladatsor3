@@ -30,6 +30,10 @@ namespace ciklus_feladatsor3
             }
             Console.WriteLine("A számok összege: " + osszeg);
             Console.WriteLine("----------------------------------------");
+            double atlag = osszeg / szamok.Count;
+            Console.WriteLine("A számok átlaga: " + atlag);
+            Console.WriteLine("----------------------------------------");
+
 
 
         }
