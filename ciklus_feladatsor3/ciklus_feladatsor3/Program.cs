@@ -33,6 +33,22 @@ namespace ciklus_feladatsor3
             double atlag = osszeg / szamok.Count;
             Console.WriteLine("A számok átlaga: " + atlag);
             Console.WriteLine("----------------------------------------");
+            int min = szamok[0];
+            int max = szamok[0];
+            foreach (var item in szamok)
+            {
+                if (item < min)
+                {
+                    min = item;
+                }
+                if (item > max)
+                {
+                    max = item;
+                }
+            }
+            Console.WriteLine("A legkisebb szám: " + min);
+            Console.WriteLine("A legnagyobb szám: " + max);
+            Console.WriteLine("----------------------------------------");
 
 
 
