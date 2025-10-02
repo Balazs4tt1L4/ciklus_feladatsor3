@@ -1,0 +1,7 @@
+C:\Users\balazsa\source\repos\ciklus_feladatsor3\ciklus_feladatsor3\bin\Debug\ciklus_feladatsor3.exe.config
+C:\Users\balazsa\source\repos\ciklus_feladatsor3\ciklus_feladatsor3\bin\Debug\ciklus_feladatsor3.exe
+C:\Users\balazsa\source\repos\ciklus_feladatsor3\ciklus_feladatsor3\bin\Debug\ciklus_feladatsor3.pdb
+C:\Users\balazsa\source\repos\ciklus_feladatsor3\ciklus_feladatsor3\obj\Debug\ciklus_feladatsor3.csproj.AssemblyReference.cache
+C:\Users\balazsa\source\repos\ciklus_feladatsor3\ciklus_feladatsor3\obj\Debug\ciklus_feladatsor3.csproj.CoreCompileInputs.cache
+C:\Users\balazsa\source\repos\ciklus_feladatsor3\ciklus_feladatsor3\obj\Debug\ciklus_feladatsor3.exe
+C:\Users\balazsa\source\repos\ciklus_feladatsor3\ciklus_feladatsor3\obj\Debug\ciklus_feladatsor3.pdb
