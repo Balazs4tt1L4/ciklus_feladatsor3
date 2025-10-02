@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -49,6 +50,25 @@ namespace ciklus_feladatsor3
             Console.WriteLine("A legkisebb szám: " + min);
             Console.WriteLine("A legnagyobb szám: " + max);
             Console.WriteLine("----------------------------------------");
+            bool vanKisebb = false;
+            foreach (var item in szamok)
+            {
+                if (item < 5)
+                {
+                    vanKisebb = true;
+                    break;
+                }
+            }
+            if (vanKisebb)
+            {
+                Console.WriteLine("Van 5-nél kisebb szám a listában.");
+            }
+            else
+            {
+                Console.WriteLine("Nincs 5-nél kisebb szám a listában.");
+            }
+            Console.WriteLine("----------------------------------------");
+
 
 
 
