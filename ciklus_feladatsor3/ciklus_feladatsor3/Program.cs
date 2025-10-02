@@ -30,56 +30,6 @@ namespace ciklus_feladatsor3
             }
             Console.WriteLine("A számok összege: " + osszeg);
             Console.WriteLine("----------------------------------------");
-            double atlag = osszeg / szamok.Count;
-            Console.WriteLine("A számok átlaga: " + atlag);
-            Console.WriteLine("----------------------------------------");
-            int min = szamok[0];
-            int max = szamok[0];
-            foreach (var item in szamok)
-            {
-                if (item < min)
-                {
-                    min = item;
-                }
-                if (item > max)
-                {
-                    max = item;
-                }
-            }
-            Console.WriteLine("A legkisebb szám: " + min);
-            Console.WriteLine("A legnagyobb szám: " + max);
-            Console.WriteLine("----------------------------------------");
-            //vizsgáld meg hogy van-e 5-nél kisebb szám a listában
-            bool vanKisebb = false;
-            foreach (var item in szamok)
-            {
-                if (item < 5)
-                {
-                    vanKisebb = true;
-                    break;
-                }
-            }
-            if (vanKisebb)
-            {
-                Console.WriteLine("Van 5-nél kisebb szám a listában.");
-            }
-            else
-            {
-                Console.WriteLine("Nincs 5-nél kisebb szám a listában.");
-            }
-            Console.WriteLine("----------------------------------------");
-            //számold meg hogy hány 90-nél nagyobb szám van a listában és írd ki őket
-            int db = 0;
-            Console.Write("A 90-nél nagyobb számok: ");
-            foreach (var item in szamok)
-            {
-                if (item > 90)
-                {
-                    db++;
-                    Console.Write(item + " ");
-                }
-            }
-
 
 
         }
